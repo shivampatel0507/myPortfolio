@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivam Patel | Backend Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="home-page" style="background: #0f172a; color: white; font-family: 'Inter', sans-serif;">
+    
+    <canvas id="particles" style="position: fixed; top: 0; left: 0; z-index: -1;"></canvas>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-code"></i>
+                    <span style="background: linear-gradient(to right, #6366f1, #22d3ee); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 700;">Shivam Patel</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active" style="color: #22d3ee;">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li><a href="skills.html" class="nav-link">Skills</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="home-content" style="padding-top: 100px;">
+        <section class="hero" style="min-height: 85vh; display: flex; align-items: center; justify-content: center;">
+            <div class="hero-content" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 4rem; max-width: 1100px; width: 100%; align-items: center; padding: 2rem;">
+                
+                <div class="profile-card" style="position: relative; border-radius: 30px; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(10px); background: rgba(255,255,255,0.03); transition: 0.5s;" 
+                     onmouseover="this.style.transform='scale(1.02) perspective(1000px) rotateY(-5deg)'; this.style.borderColor='#6366f1';"
+                     onmouseout="this.style.transform='scale(1) perspective(1000px) rotateY(0deg)'; this.style.borderColor='rgba(255,255,255,0.1)';">
+                    <img src="shivam.png" alt="Shivam Patel" class="profile-image" style="width: 100%; display: block; filter: grayscale(20%);">
+                    <div style="position: absolute; bottom: 0; width: 100%; background: linear-gradient(transparent, rgba(15, 23, 42, 0.9)); padding: 2rem; text-align: center;">
+                        <p style="font-weight: 600; letter-spacing: 2px; text-transform: uppercase; font-size: 0.8rem; color: #22d3ee;"></p>
+                    </div>
+                </div>
+
+                <div class="hero-text" style="text-align: left;">
+                    <h1 style="font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.1; margin-bottom: 1.5rem;">
+                        Hello, I'm <br><span style="background: linear-gradient(to right, #6366f1, #22d3ee); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 800;">Shivam Patel</span>
+                    </h1>
+                    <p style="color: #94a3b8; font-size: 1.2rem; margin-bottom: 2rem; max-width: 500px;">Specializing in scalable APIs with Java Spring Boot, Node.js, and modern databases.</p>
+                    
+                    <div style="display: flex; gap: 3rem; margin-bottom: 2.5rem;">
+                        <div>
+                            <span style="display: block; font-size: 2.2rem; font-weight: 800;">3+</span>
+                            <span style="color: #6366f1; font-weight: 600; font-size: 0.8rem; text-transform: uppercase;">Projects</span>
+                        </div>
+                        <div>
+                            <span style="display: block; font-size: 2.2rem; font-weight: 800;">1+</span>
+                            <span style="color: #6366f1; font-weight: 600; font-size: 0.8rem; text-transform: uppercase;">Year Exp.</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-buttons" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="projects.html" style="padding: 1rem 2rem; background: #6366f1; color: white; text-decoration: none; border-radius: 12px; font-weight: 700; transition: 0.3s; box-shadow: 0 10px 20px rgba(99, 102, 241, 0.3);" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 15px 25px rgba(99, 102, 241, 0.4)'" onmouseout="this.style.transform='translateY(0)'">View Projects</a>
+                        <a href="contact.html" style="padding: 1rem 2rem; border: 1px solid rgba(255,255,255,0.2); color: white; text-decoration: none; border-radius: 12px; font-weight: 700; transition: 0.3s; background: rgba(255,255,255,0.05);" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='rgba(255,255,255,0.05)'">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container" style="max-width: 1100px; margin: 0 auto 100px; padding: 0 2rem;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
+                
+                <div class="card" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 24px; padding: 2.5rem; text-align: center; backdrop-filter: blur(10px); transition: 0.4s;"
+                     onmouseover="this.style.transform='translateY(-10px)'; this.style.borderColor='#6366f1';" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(255,255,255,0.1)';">
+                    <i class="fas fa-project-diagram" style="font-size: 2rem; color: #6366f1; margin-bottom: 1.5rem;"></i>
+                    <h3 style="margin-bottom: 1rem;">Projects</h3>
+                    <a href="projects.html" style="color: #22d3ee; text-decoration: none; font-weight: 600;">See All →</a>
+                </div>
+
+                <div class="card" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 24px; padding: 2.5rem; text-align: center; backdrop-filter: blur(10px); transition: 0.4s;"
+                     onmouseover="this.style.transform='translateY(-10px)'; this.style.borderColor='#22d3ee';" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(255,255,255,0.1)';">
+                    <i class="fas fa-graduation-cap" style="font-size: 2rem; color: #22d3ee; margin-bottom: 1.5rem;"></i>
+                    <h3 style="margin-bottom: 1rem;">Tech Stack</h3>
+                    <a href="skills.html" style="color: #22d3ee; text-decoration: none; font-weight: 600;">Explore Skills →</a>
+                </div>
+
+                <div class="card" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 24px; padding: 2.5rem; text-align: center; backdrop-filter: blur(10px); transition: 0.4s;"
+                     onmouseover="this.style.transform='translateY(-10px)'; this.style.borderColor='#a855f7';" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(255,255,255,0.1)';">
+                    <i class="fas fa-user" style="font-size: 2rem; color: #a855f7; margin-bottom: 1.5rem;"></i>
+                    <h3 style="margin-bottom: 1rem;">About Me</h3>
+                    <a href="about.html" style="color: #22d3ee; text-decoration: none; font-weight: 600;">Learn More →</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" style="padding: 3rem 0; text-align: center; border-top: 1px solid rgba(255,255,255,0.1); color: #64748b;">
+        <p>© 2026 Shivam Patel. Built with ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

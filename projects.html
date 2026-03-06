@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Shivam Patel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="projects-page" style="background: #0f172a; font-family: 'Inter', sans-serif; color: white;">
+
+    <canvas id="particles" style="position: fixed; top: 0; left: 0; z-index: -1;"></canvas>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-code"></i>
+                    <span style="background: linear-gradient(to right, #6366f1, #22d3ee); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 700;">Shivam Patel</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="projects.html" class="nav-link active" style="color: #22d3ee;">Projects</a></li>
+                    <li><a href="skills.html" class="nav-link">Skills</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container section" style="max-width: 1200px; margin: 120px auto 60px; padding: 0 2rem; text-align: center;">
+        
+        <section class="projects-hero" style="margin-bottom: 5rem; animation: fadeIn 1s ease-out;">
+            <h1 style="font-size: clamp(2.5rem, 8vw, 4rem); margin-bottom: 1rem; line-height: 1.1;">
+                Featured <span style="background: linear-gradient(to right, #6366f1, #22d3ee); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Work</span>
+            </h1>
+            <p style="color: #94a3b8; font-size: 1.2rem; max-width: 700px; margin: 0 auto;">
+                A collection of high-performance systems ranging from Microservices to Computer Vision.
+            </p>
+        </section>
+
+        
+
+        <div class="projects-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2.5rem; text-align: left;">
+            
+            <div class="card project-card" 
+                 style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 28px; padding: 2.5rem; backdrop-filter: blur(15px); transition: 0.4s; position: relative; display: flex; flex-direction: column; justify-content: space-between;"
+                 onmouseover="this.style.transform='translateY(-10px)'; this.style.borderColor='#6366f1'; this.style.background='rgba(255, 255, 255, 0.06)';"
+                 onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(255, 255, 255, 0.1)'; this.style.background='rgba(255, 255, 255, 0.03)';">
+                
+                <div>
+                    <div style="font-size: 2rem; color: #6366f1; margin-bottom: 1.5rem;"><i class="fas fa-book-open"></i></div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Online Bookstore</h3>
+                    <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">
+                        High-performance Java Spring Boot microservices integrated with a responsive React frontend.
+                    </p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem;">
+                        <span style="font-size: 0.75rem; padding: 0.3rem 0.8rem; background: rgba(99, 102, 241, 0.15); border: 1px solid rgba(99, 102, 241, 0.3); border-radius: 50px; color: #a5b4fc;">Java</span>
+                        <span style="font-size: 0.75rem; padding: 0.3rem 0.8rem; background: rgba(99, 102, 241, 0.15); border: 1px solid rgba(99, 102, 241, 0.3); border-radius: 50px; color: #a5b4fc;">Spring Boot</span>
+                    </div>
+                </div>
+                
+                <a href="https://github.com/yourusername/bookstore" target="_blank" style="display: flex; align-items: center; justify-content: center; gap: 10px; background: #24292e; color: white; text-decoration: none; padding: 0.8rem; border-radius: 14px; font-weight: 600; transition: 0.3s; border: 1px solid rgba(255,255,255,0.1);">
+                    <i class="fab fa-github"></i> Source Code
+                </a>
+            </div>
+
+            <div class="card project-card" 
+                 style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 28px; padding: 2.5rem; backdrop-filter: blur(15px); transition: 0.4s; display: flex; flex-direction: column; justify-content: space-between;"
+                 onmouseover="this.style.transform='translateY(-10px)'; this.style.borderColor='#22d3ee'; this.style.background='rgba(255, 255, 255, 0.06)';"
+                 onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(255, 255, 255, 0.1)'; this.style.background='rgba(255, 255, 255, 0.03)';">
+                
+                <div>
+                    <div style="font-size: 2rem; color: #22d3ee; margin-bottom: 1.5rem;"><i class="fas fa-user-check"></i></div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Face Recognition</h3>
+                    <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">
+                        Automated attendance logging using Python, OpenCV, and deep learning face embeddings.
+                    </p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem;">
+                        <span style="font-size: 0.75rem; padding: 0.3rem 0.8rem; background: rgba(34, 211, 238, 0.15); border: 1px solid rgba(34, 211, 238, 0.3); border-radius: 50px; color: #22d3ee;">Python</span>
+                        <span style="font-size: 0.75rem; padding: 0.3rem 0.8rem; background: rgba(34, 211, 238, 0.15); border: 1px solid rgba(34, 211, 238, 0.3); border-radius: 50px; color: #22d3ee;">OpenCV</span>
+                    </div>
+                </div>
+                
+                <a href="https://github.com/yourusername/face-attendance" target="_blank" style="display: flex; align-items: center; justify-content: center; gap: 10px; background: #24292e; color: white; text-decoration: none; padding: 0.8rem; border-radius: 14px; font-weight: 600; transition: 0.3s; border: 1px solid rgba(255,255,255,0.1);">
+                    <i class="fab fa-github"></i> Source Code
+                </a>
+            </div>
+
+            <div class="card project-card" 
+                 style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 28px; padding: 2.5rem; backdrop-filter: blur(15px); transition: 0.4s; position: relative; display: flex; flex-direction: column; justify-content: space-between;"
+                 onmouseover="this.style.transform='translateY(-10px)'; this.style.borderColor='#a855f7'; this.style.background='rgba(255, 255, 255, 0.06)';"
+                 onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(255, 255, 255, 0.1)'; this.style.background='rgba(255, 255, 255, 0.03)';">
+                
+                <div style="position: absolute; top: 20px; right: 20px; background: linear-gradient(45deg, #f59e0b, #d97706); padding: 4px 12px; border-radius: 50px; font-size: 0.7rem; font-weight: 800; text-transform: uppercase;">Active Dev</div>
+                
+                <div>
+                    <div style="font-size: 2rem; color: #a855f7; margin-bottom: 1.5rem;"><i class="fas fa-video"></i></div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">AI CCTV Analysis</h3>
+                    <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">
+                        Real-time threat detection and behavioral analysis using custom-trained YOLO models.
+                    </p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem;">
+                        <span style="font-size: 0.75rem; padding: 0.3rem 0.8rem; background: rgba(168, 85, 247, 0.15); border: 1px solid rgba(168, 85, 247, 0.3); border-radius: 50px; color: #d8b4fe;">YOLO v8</span>
+                    </div>
+                </div>
+                
+                <a href="https://github.com/yourusername/ai-cctv" target="_blank" style="display: flex; align-items: center; justify-content: center; gap: 10px; background: #24292e; color: white; text-decoration: none; padding: 0.8rem; border-radius: 14px; font-weight: 600; transition: 0.3s; border: 1px solid rgba(255,255,255,0.1);">
+                    <i class="fab fa-github"></i> Repository
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="site-footer" style="padding: 3rem 0; text-align: center; border-top: 1px solid rgba(255,255,255,0.1); color: #64748b;">
+        <p>© 2026 Shivam Patel | Code is Poetry</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
